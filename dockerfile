@@ -12,7 +12,7 @@ RUN npm run build
 
 FROM nginx:alpine
 
-COPY --from=build /app/dist/projekti2/browser /usr/share/nginx/html
+COPY --from=build /app/dist/angular-example/browser /usr/share/nginx/html
 
 EXPOSE 80
 
